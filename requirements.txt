@@ -1,0 +1,2 @@
+# No external packages are required for this local API project.
+# Python 3 standard library only.

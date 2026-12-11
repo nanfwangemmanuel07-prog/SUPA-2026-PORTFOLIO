@@ -1,0 +1,8 @@
+# Keep generated files, private settings, and environments out of Git.
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+sales_report.txt
+.DS_Store
